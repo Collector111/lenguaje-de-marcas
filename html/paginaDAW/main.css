@@ -1,25 +1,31 @@
-img{
+.especial {
     width: 60%;
 }
-img:hover{
+
+.especial:hover {
     animation-name: flotar;
-  animation-duration: 2.4s;
-  animation-timing-function: ease-in-out; /* linear | ease | ease-in | ease-out | ease-in-out | cubic-bezier(...) | steps(...) */
-  animation-delay: 0.2s;                  /* admite valores negativos, ej: -1s para empezar ya avanzada */
-  animation-iteration-count: infinite;    /* número (ej: 3) o infinite */
-  animation-direction: alternate;         /* normal | reverse | alternate | alternate-reverse */
-  animation-fill-mode: both;              /* none | forwards | backwards | both */
-  animation-play-state: running;
+    animation-duration: 2.4s;
+    animation-timing-function: ease-in-out;
+    /* linear | ease | ease-in | ease-out | ease-in-out | cubic-bezier(...) | steps(...) */
+    animation-delay: 0.2s;
+    /* admite valores negativos, ej: -1s para empezar ya avanzada */
+    animation-iteration-count: infinite;
+    /* número (ej: 3) o infinite */
+    animation-direction: alternate;
+    /* normal | reverse | alternate | alternate-reverse */
+    animation-fill-mode: both;
+    /* none | forwards | backwards | both */
+    animation-play-state: running;
 }
 
-body{
+body {
     background-color: #07478F;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: white;
     text-align: center;
 }
 
-#why{
+#why {
     margin-left: 25%;
     background-color: rgb(13, 188, 80);
     width: 50%;
@@ -27,71 +33,97 @@ body{
     box-shadow: 50px 50px 50px black;
 }
 
-ul{
+ul {
     text-align: left;
 }
-#pie{
+
+#pie {
     text-align: right;
 }
-table{
+
+table {
     width: 100%;
     height: 100%;
     box-shadow: 50px 50px 50px black;
 }
 
-button{
+button {
     border-radius: 50px;
     background-color: rgb(118, 179, 6);
 }
 
-a{
+.btn-header {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: #ffffff;
     text-decoration: none;
+    border-radius: 60px;
 }
+
 
 
 @keyframes deslizar {
-    from{transform: translateX(0);background-color: #07478F;}
-    to{transform: rotateX('angle'); background-color: #0cec8b;}
-}
-@keyframes flotar {
-  0% {
-    transform: translateY(0px) rotate(0deg);
-    opacity: 0.85;
-  }
-  50% {
-    transform: translateY(-12px) rotate(2deg);
-    opacity: 1;
-  }
-  100% {
-    transform: translateY(0px) rotate(0deg);
-    opacity: 0.85;
-  }
+    from {
+        transform: translateX(0);
+        background-color: #07478F;
+    }
+
+    to {
+        transform: rotateX('angle');
+        background-color: #0cec8b;
+    }
 }
 
-details{
+@keyframes flotar {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.85;
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.85;
+    }
+}
+
+details {
     animation-name: deslizar;
     animation-duration: 2s;
-animation-timing-function: ease-in-out;
-animation-delay: 1s;
-animation-iteration-count: infinite;
-animation-direction: alternate;
-animation-fill-mode: forwards;
-animation-play-state: running;
-border-radius: 40px;
-margin-left: 30%;
-margin-right: 30%;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    border-radius: 40px;
+    margin-left: 30%;
+    margin-right: 30%;
 }
 
-header{
+header {
     background-color: antiquewhite;
-    border-radius: 30px;
+    border-radius: 60px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
 }
 
-button:hover {
-  background-color: rgba(250, 0, 0, 0.911);
-  border-color: #38bdf8;
-  color: #38bdf8;
-  transform: translateY(-2px);
-  
+.btn-header:hover {
+    background-color: rgba(250, 233, 0, 0.911);
+    border-color: #bff838;
+    color: #38bdf8;
+    transform: translateY(-4px);
 }
 
+.logo {
+    height: auto;
+    width: 100px;
+    border-radius: 60px;
+}
