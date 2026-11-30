@@ -66,7 +66,7 @@ button {
 
     to {
         transform: rotateX('angle');
-        background-color: #0cec8b;
+        background-color: #08a561;
     }
 }
 
@@ -125,7 +125,7 @@ header {
 
 details[open]{
     animation: none;              
-    background-color: #0cec8b;    
+    background-color: #08a561;    
     border-radius: 40px;
     margin-left: 30%;
     margin-right: 30%;
